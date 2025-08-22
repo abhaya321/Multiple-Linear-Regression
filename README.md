@@ -1,35 +1,44 @@
-# Multiple Linear Regression from Scratch
+# Manual Multivariable Linear Regression Project
 
-This project demonstrates a **manual implementation of Multiple Linear Regression** using Python.  
-I built this project without using libraries like scikit-learn, to **understand the mathematics and logic behind regression** step by step.
+## Overview
+This project implements multivariable linear regression from scratch using Python and NumPy, without using sklearn's built-in regression functions. The goal is to understand the underlying mechanics of linear regression including:
 
-## 📌 Project Overview
-- Implemented **Multiple Linear Regression (MLR)** entirely from scratch.  
-- Wrote Python functions for:
-  - Data preprocessing
-  - Calculating coefficients (using Normal Equation / Gradient Descent — depending on approach)
-  - Making predictions
-  - Evaluating performance with error metrics  
-- Goal: Strengthen mathematical understanding of regression instead of relying on built-in ML libraries.
+- Data preprocessing and feature scaling
+- Adding intercept term
+- Implementing gradient descent algorithm
+- Cost function computation (Mean Squared Error)
+- Model training and convergence checking
+- Model evaluation (MSE and R²)
+- Visualization of cost convergence and predictions
 
-## ⚙️ Tech Stack
-- Python  
-- NumPy (for matrix operations)  
-- matplotlib (for visualization)  
+## Dataset
+The project uses the Boston Housing dataset (or any similar dataset with multiple features and continuous target variable).
 
-## 🚀 Steps
-1. Load and preprocess dataset  
-2. Implement MLR functions (no scikit-learn)  
-3. Train model by calculating regression coefficients  
-4. Predict outcomes based on multiple input features  
-5. Evaluate with metrics like R², MAE, or RMSE  
-6. Visualize predictions vs actual results  
+## How It Works
+1. Load and preprocess the data.
+2. Scale features manually or using libraries.
+3. Add intercept term for bias.
+4. Split data into training and test sets.
+5. Initialize model parameters.
+6. Use gradient descent to iteratively optimize parameters by minimizing cost.
+7. Implement convergence criteria to stop training early.
+8. Evaluate the model on test data using MSE and R².
+9. Plot cost decrease and actual vs predicted values.
 
-## 🎯 Learning Outcome
-Through this project, I learned:
-- The **mathematical foundation of Multiple Linear Regression**  
-- How to derive regression coefficients manually  
-- Implementing regression step by step without external ML libraries  
-- Greater confidence in applying regression both manually and with ML frameworks later  
+## How to Run
+- Ensure you have Python installed with NumPy, Pandas, and Matplotlib.
+- Place the dataset as a CSV and load it.
+- Run the script manual_linear_regression.py (or your notebook).
+- Check console output for training progress and evaluation.
+- View generated plots for cost convergence and prediction accuracy.
 
-This is a concept-building project to fully understand how Multiple Linear Regression works under the hood.
+## Key Files
+- manual_linear_regression.py (main script with manual implementation)
+- Dataset file (e.g., boston_housing.csv)
+
+## Learnings
+- Understanding matrix operations in linear regression.
+- Implementing gradient descent manually.
+- Effect of learning rate and iterations on convergence.
+- Importance of feature scaling.
+- Evaluating regression models with MSE and R².
